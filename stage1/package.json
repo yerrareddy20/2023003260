@@ -1,0 +1,15 @@
+{
+  "name": "affordmed-stage1",
+  "version": "1.0.0",
+  "description": "Afford Medical Technologies - Stage 1: Priority Notification System",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/priorityNotifications.js",
+    "dev": "ts-node priorityNotifications.ts"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5",
+    "ts-node": "^10.9.2",
+    "@types/node": "^20.12.7"
+  }
+}
